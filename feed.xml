@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>アキバの沼</title>
     <link>https://futamania.github.io/akiba-no-numa/</link>
     <atom:link href="https://futamania.github.io/akiba-no-numa/feed.xml" rel="self" type="application/rss+xml" />
-    <description>秋葉原の特価・ジャンク・中古パーツを手で集めた個人サイト。イオシスのジャンク特集、読み物とプロジェクト記事の更新一覧。</description>
+    <description>秋葉原の特価・ジャンク・中古パーツを手で集めた個人サイト。管理人はネフダスキー。イオシスのジャンク特集、読み物とプロジェクト記事の更新一覧。</description>
+    <dc:creator>ネフダスキー</dc:creator>
+    <managingEditor>ネフダスキー</managingEditor>
     <language>ja</language>
     <lastBuildDate>Sat, 28 Nov 2026 08:29:00 +0900</lastBuildDate>
     <image>
@@ -18,6 +20,7 @@
       <link>https://futamania.github.io/akiba-no-numa/#deals</link>
       <guid isPermaLink="false">akiba-no-numa-deals-20261128</guid>
       <pubDate>Sat, 28 Nov 2026 08:29:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
       <description>ツクモ、ドスパラ、ソフマップ、パソコン工房、イオシス、アークの6店を歩いて手でメモした特価・中古入荷191件。2026年11月28日 08:29確認分。前回からの値下げ分も分かるようにしてある。</description>
     </item>
 
@@ -26,6 +29,7 @@
       <link>https://futamania.github.io/akiba-no-numa/#iosys-junk</link>
       <guid isPermaLink="false">akiba-no-numa-iosys-junk</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
       <description>ジャンク専門店「アキバ路地裏ジャンク店」の歩き方。保証なし・店頭のみ・用途が合えば通常中古の半額以下、が要点。値札の読み方と店頭チェックの流れは図解にした。</description>
     </item>
 
@@ -34,6 +38,7 @@
       <link>https://futamania.github.io/akiba-no-numa/#articles</link>
       <guid isPermaLink="false">akiba-no-numa-junk-ssd-hdd</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
       <description>中古ストレージは「安いけど怖い」の代表格。怖さの中身を分解すると、見るべき場所は意外と少ない。</description>
     </item>
 
@@ -42,6 +47,7 @@
       <link>https://futamania.github.io/akiba-no-numa/#articles</link>
       <guid isPermaLink="false">akiba-no-numa-tsukumo-flyer</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
       <description>チラシの「安い」は本当か。同じ型番を通販最安と比べた記事が出ていたので、数字を借りて読み解く。</description>
     </item>
 
@@ -50,6 +56,7 @@
       <link>https://futamania.github.io/akiba-no-numa/#articles</link>
       <guid isPermaLink="false">akiba-no-numa-used-minipc</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
       <description>アキバの中古ミニPCは玉石混交。筐体の新しさより、中身の世代で値段の妥当性が決まる。</description>
     </item>
 
@@ -58,6 +65,7 @@
       <link>https://futamania.github.io/akiba-no-numa/#projects</link>
       <guid isPermaLink="false">akiba-no-numa-home-server</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
       <description>余ったSSDとPi 5で、家のファイル置き場＋メディアサーバーにする。買うものリストと手順つき。</description>
     </item>
 
@@ -66,6 +74,7 @@
       <link>https://futamania.github.io/akiba-no-numa/#projects</link>
       <guid isPermaLink="false">akiba-no-numa-pet-camera</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
       <description>Pi＋カメラモジュールで、留守中の猫の様子をスマホで見る。市販カメラの月額プランなしで運用できる。</description>
     </item>
 
