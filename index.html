@@ -414,6 +414,67 @@
       details.fold .fold-btn { border: none; padding: 0; text-decoration: underline; text-underline-offset: 4px; }
       details.fold[open] .fold-btn { background: transparent; color: var(--accent); }
     </style>
+    <style>
+      /* ===== 見出しにもターミナル。ヘッダーと地続きの装飾 ===== */
+      :root { --prompt: #0b7a34; }
+      @media (prefers-color-scheme: dark) { :root { --prompt: #39ff6a; } }
+      /* 大見出し：ヘッダーと同じ濃緑黒の帯に発光文字。プロンプトと点滅カーソルまで付ける */
+      h2.sec {
+        background-color: #02120a;
+        background-image:
+          radial-gradient(rgba(74, 255, 140, 0.13) 1px, transparent 1.4px),
+          linear-gradient(180deg, rgba(74, 255, 140, 0.07), rgba(74, 255, 140, 0) 55%);
+        background-size: 14px 14px, 100% 100%;
+        border: 1px solid #0a3d22;
+        color: #39ff6a;
+        text-shadow: 0 0 5px rgba(57, 255, 106, 0.8), 0 0 16px rgba(57, 255, 106, 0.45), 0 0 34px rgba(57, 255, 106, 0.25);
+        padding: 0.6rem 0.95rem 0.65rem;
+        font-size: 21px;
+        letter-spacing: 0.01em;
+      }
+      h2.sec::before {
+        content: "> ";
+        font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-weight: 700; color: #7dff9e;
+        text-shadow: 0 0 6px rgba(125, 255, 158, 0.7);
+      }
+      h2.sec::after {
+        content: "_";
+        font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        margin-left: 0.12em;
+        animation: term-blink 1.1s steps(1, end) infinite;
+      }
+      @media (prefers-reduced-motion: reduce) { h2.sec::after { animation: none; } }
+      /* 折りたたみ特集のタイトル：同じ帯でも発光は一段落として、カーソルは付けない */
+      details.fold .fold-title {
+        background-color: #02120a;
+        background-image: radial-gradient(rgba(74, 255, 140, 0.12) 1px, transparent 1.4px);
+        background-size: 14px 14px;
+        border: 1px solid #0a3d22;
+        color: #7dff9e;
+        text-shadow: 0 0 6px rgba(125, 255, 158, 0.4);
+        padding: 0.45rem 0.8rem 0.5rem;
+      }
+      details.fold .fold-title::before {
+        content: "> ";
+        font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-weight: 700; color: #39ff6a;
+        text-shadow: 0 0 6px rgba(57, 255, 106, 0.6);
+      }
+      /* 小見出し：帯はなし。等幅のプロンプト記号だけを頭に置く */
+      .biggest h2::before, .toolbox h2::before,
+      .prose h3::before, article.reading h3::before {
+        content: "> ";
+        font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-weight: 700; color: var(--prompt);
+      }
+      /* 記事内の小見出しはさらに控えめに */
+      article.reading h4::before {
+        content: "> ";
+        font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+        font-weight: 700; color: var(--prompt); opacity: 0.7;
+      }
+    </style>
   </head>
   <body>
     <main>
@@ -655,13 +716,15 @@
         <p>価格は店を回って値札を見たり、各店のページやチラシを見たりして、手で集めてる。数字の出典は見た記事やページで、各商品に出典リンクと確認時刻を付けてある。確認できてないことは「未確認」と書く。やってない検証や体験談は書かない。</p>
         <p>現地写真は、運営者が2026年11月27日に秋葉原で撮った実写真3枚。特価ケースと中古値札、店頭の通りだ。キャプションに撮影日を付けてある。写ってる価格は撮影時点のもの。</p>
         <p>価格も在庫もすぐ変わる。買う前に出典元と店頭で確認を。このサイトの情報で損しても責任は取れない。</p>
+        <h3>広告について</h3>
+        <p>このサイトは、もしもアフィリエイトなどの広告プログラムを利用している。記事内のリンクから購入されると、サイト運営者に報酬が入る場合がある。読者が払う金額が増えるわけじゃない。載せるかどうかは値段と中身で決めていて、報酬があるからといって持ち上げることはしていない。店回りの足代くらいになればいいな、くらいの温度でやっている。</p>
         <h3>計測について</h3>
         <p>アクセス解析はGoogle Analytics 4で数えてる。測定IDはG-R8HK6PWM3X。数えてるのはページビューと、出典リンクのクリック、ウォッチの追加・解除、合計シミュレーターへの追加・除外、記事を開いた時だけ。個人を特定する情報は送らない。広告向けのシグナル、Googleシグナルと広告パーソナライズはオフにしてある。</p>
           </div>
         </details>
       </section>
 
-      <footer>載せてるのは、回ってる店の特価・セール・中古入荷だけ。全商品の最安を保証するページじゃない。価格・在庫は出典元の表示が正。分からないものは「未確認」と書く方針でやってる。</footer>
+      <footer>載せてるのは、回ってる店の特価・セール・中古入荷だけ。全商品の最安を保証するページじゃない。価格・在庫は出典元の表示が正。分からないものは「未確認」と書く方針でやってる。このサイトはもしもアフィリエイトなどの広告プログラムを利用していて、リンクから購入されると運営者に報酬が入る場合がある。買う側の値段が上がることはない。</footer>
     </main>
 
     <script>
