@@ -208,10 +208,16 @@
       .buylist .bnote { font-size: 14px; color: var(--dim); line-height: 1.65; }
       .buylist .bprice { font-size: 14px; margin-top: 0.15rem; }
       .buylist .find { margin-top: 0.4rem; border: 1px solid var(--text); padding: 0.25rem 0.65rem; font-weight: 700; font-size: 14px; }
+      .buylist .buy-actions { margin-top: 0.4rem; display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+      .buylist .buy-actions .find { margin-top: 0; }
+      .aff-link { display: inline-flex; align-items: center; min-height: 2.25rem; border: 1px solid var(--accent); color: var(--accent); padding: 0.25rem 0.65rem; font-weight: 700; font-size: 14px; text-decoration: none; background: var(--surface); white-space: nowrap; }
+      .aff-link[data-aff-status="placeholder"] { border-style: dashed; }
       table.buy { width: 100%; border-collapse: collapse; font-size: 14px; text-align: left; margin-top: 0.3rem; }
       table.buy th { border-bottom: 1px solid var(--text); padding: 0.3rem 0.5rem 0.3rem 0; font-weight: 700; }
       table.buy td { border-bottom: 1px solid var(--border); padding: 0.55rem 0.5rem 0.55rem 0; vertical-align: top; }
       table.buy .find { border: 1px solid var(--text); padding: 0.25rem 0.65rem; font-weight: 700; white-space: nowrap; }
+      table.buy .buy-actions { display: flex; flex-direction: column; gap: 0.35rem; align-items: flex-start; }
+      table.buy .aff-link { white-space: nowrap; }
       .memo { margin-top: 0.9rem; background: var(--surface); padding: 0.75rem 0.9rem; font-size: 14px; line-height: 1.75; }
       .memo b { font-weight: 900; }
       @media (max-width: 639px) { .buywrap { display: none; } }
@@ -848,11 +854,11 @@
         difficultyLabel: "★★☆ 中級。コマンド操作が少しだけ",
         time: "半日〜1日",
         buy: [
-          { name: "Raspberry Pi 5 本体 8GB", note: "サーバー用途はメモリ多めが正解", priceGuide: "15,000円前後が目安", keyword: "Raspberry Pi" },
-          { name: "microSDカード 64GB A2規格", note: "OS用。安物は壊れやすいのでブランド品を", priceGuide: "1,500円前後が目安", keyword: "microSD" },
-          { name: "外付けSSD 1TB USB接続", note: "データ置き場。特価の内蔵SSD＋USBケースでも可", priceGuide: "特価で1万円台が目安", keyword: "SSD 1TB" },
-          { name: "公式USB-C電源 5V/5A", note: "電力不足は不安定の元。公式推奨", priceGuide: "2,000円前後が目安", keyword: "USB-C 電源" },
-          { name: "冷却ケース／ファン付きケース", note: "常時稼働なので放熱は必須", priceGuide: "2,000〜3,000円が目安", keyword: "ケース" }
+          { name: "Raspberry Pi 5 本体 8GB", note: "サーバー用途はメモリ多めが正解", priceGuide: "15,000円前後が目安", keyword: "Raspberry Pi", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarutsuelec%2F2782704%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarutsuelec%2Fi%2F10025954%2F" },
+          { name: "microSDカード 64GB A2規格", note: "OS用。安物は壊れやすいのでブランド品を", priceGuide: "1,500円前後が目安", keyword: "microSD", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fpc-goodmedia%2F20220908-000001%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fpc-goodmedia%2Fi%2F10027761%2F" },
+          { name: "外付けSSD 1TB USB接続", note: "データ置き場。特価の内蔵SSD＋USBケースでも可", priceGuide: "特価で1万円台が目安", keyword: "SSD 1TB", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Felecom%2F4549550415958%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Felecom%2Fi%2F10070316%2F" },
+          { name: "USB-C電源 27W（Pi 5対応）", note: "電力不足は不安定の元。27W対応品を選ぶ", priceGuide: "2,000円前後が目安", keyword: "USB-C 電源", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fthrsparkle%2Fb0cxxxdb71%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fthrsparkle%2Fi%2F10057678%2F" },
+          { name: "冷却ケース／ファン付きケース", note: "常時稼働なので放熱は必須", priceGuide: "2,000〜3,000円が目安", keyword: "ケース", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fzekei%2Fe01_raspi_case_argonv3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzekei%2Fi%2F10000868%2F" }
         ],
         steps: ["Raspberry Pi ImagerでmicroSDにOSのRaspberry Pi OS Liteを書き込む", "SSHを有効にして起動し、自宅LANに有線でつなぐ。Wi-Fiより安定する", "外付けSSDを接続してマウントし、Sambaの共有フォルダを作る", "Jellyfinなどのメディアサーバーを入れて、テレビから見られるようにする", "写真の自動バックアップを設定し、外出先アクセスはTailscale経由にする。ポート開放はしない"],
         tips: "データはSSD、本体OSはmicroSDと分けておくと、OSが壊れてもデータが無事。特価SSDが安く買えたら総額が一気に下がる。先に言っておくと、時間が溶けるお知らせです！　設定だけで半日は余裕で消える。"
@@ -865,11 +871,11 @@
         difficultyLabel: "★☆☆ 初級。組み立て中心",
         time: "2〜3時間",
         buy: [
-          { name: "Raspberry Pi 5 または Pi Zero 2 W", note: "カメラ専用ならZero 2 Wで十分・省電力", priceGuide: "Pi Zero 2 Wで3,000円前後が目安", keyword: "Raspberry Pi" },
-          { name: "カメラモジュール 3", note: "オートフォーカス付き。広角タイプだと部屋全体が見える", priceGuide: "4,000円前後が目安", keyword: "カメラモジュール" },
-          { name: "microSDカード 32GB", note: "OS＋録画の一時保存用", priceGuide: "1,000円前後が目安", keyword: "microSD" },
-          { name: "USB電源＋長いケーブル", note: "設置場所まで届く長さを確認", priceGuide: "1,500円前後が目安", keyword: "USB 電源" },
-          { name: "小型ケース／三脚マウント", note: "猫の手が届かない高さに固定できるもの", priceGuide: "1,000〜2,000円が目安", keyword: "ケース" }
+          { name: "Raspberry Pi 5 または Pi Zero 2 W（キット）", note: "カメラ専用ならZero 2 Wで十分・省電力", priceGuide: "Pi Zero 2 Wで3,000円前後が目安", keyword: "Raspberry Pi", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkonanonline%2Fsnpr-0fx4h7hkv%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkonanonline%2Fi%2F10330570%2F" },
+          { name: "カメラモジュール 3", note: "オートフォーカス付き。広角タイプだと部屋全体が見える", priceGuide: "4,000円前後が目安", keyword: "カメラモジュール", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmarutsuelec%2F2582867%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmarutsuelec%2Fi%2F10025353%2F" },
+          { name: "microSDカード 32GB", note: "OS＋録画の一時保存用", priceGuide: "1,000円前後が目安", keyword: "microSD", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkazamidori%2F0619659184162%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkazamidori%2Fi%2F10014970%2F" },
+          { name: "USB電源＋長いケーブル", note: "設置場所まで届く長さを確認", priceGuide: "1,500円前後が目安", keyword: "USB 電源", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2F3aonlinestore%2Fpcc-usbaa330%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2F3aonlinestore%2Fi%2F10108073%2F" },
+          { name: "小型ケース／三脚マウント", note: "猫の手が届かない高さに固定できるもの", priceGuide: "1,000〜2,000円が目安", keyword: "ケース", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fsyhshop%2F1003%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsyhshop%2Fi%2F10000551%2F" }
         ],
         steps: ["PiにOSを入れて起動し、カメラモジュールをケーブルで接続", "カメラのプレビューで画角を決め、定位置に固定する", "MotionEyeや公式のストリーミングで映像配信を有効化", "動体検知をONにして、検知時に画像を保存・通知する設定を入れる", "外出先からはTailscale経由でアクセスする。公開サーバーにはしない"],
         tips: "録画しっぱなしにせず「動いた時だけ」にすると、SDの寿命も容量も全然違う。あと、猫がよく寝る場所に画角を合わせると満足度が跳ねる。"
@@ -882,11 +888,11 @@
         difficultyLabel: "★☆☆ 初級。入れてつなぐだけ",
         time: "1〜2時間",
         buy: [
-          { name: "Raspberry Pi 5。4GBで十分", note: "重いエミュレーションほどPi 5が快適", priceGuide: "13,000円前後が目安", keyword: "Raspberry Pi" },
-          { name: "microSDカード 128GB", note: "ゲームデータ用に容量大きめ", priceGuide: "2,000円前後が目安", keyword: "microSD" },
-          { name: "USBゲームコントローラー", note: "有線が遅延なし。中古・特価で十分", priceGuide: "1,500〜3,000円が目安", keyword: "コントローラー" },
-          { name: "HDMIケーブル。micro HDMI変換に注意", note: "Pi側はmicro HDMI。ここを間違える人が多い", priceGuide: "1,000円前後が目安", keyword: "HDMI" },
-          { name: "冷却付きケース", note: "ゲーム中は発熱するのでファン付き推奨", priceGuide: "2,000円前後が目安", keyword: "ケース" }
+          { name: "Raspberry Pi 5。4GBで十分（電源・ケース付きキット）", note: "重いエミュレーションほどPi 5が快適", priceGuide: "13,000円前後が目安", keyword: "Raspberry Pi", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmaison-outre%2Fse-0gwd3tmyv%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmaison-outre%2Fi%2F10094608%2F" },
+          { name: "microSDカード 128GB", note: "ゲームデータ用に容量大きめ", priceGuide: "2,000円前後が目安", keyword: "microSD", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fspd-shop%2Fsatf128g-qunc%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fspd-shop%2Fi%2F10000010%2F" },
+          { name: "USBゲームコントローラー", note: "有線が遅延なし。中古・特価で十分", priceGuide: "1,500〜3,000円が目安", keyword: "コントローラー", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Flogicool%2Ff310r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Flogicool%2Fi%2F10000185%2F" },
+          { name: "HDMIケーブル。micro HDMI変換に注意", note: "Pi側はmicro HDMI。ここを間違える人が多い", priceGuide: "1,000円前後が目安", keyword: "HDMI", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fugreen-gear%2F10600%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fugreen-gear%2Fi%2F10000821%2F" },
+          { name: "冷却付きケース", note: "ゲーム中は発熱するのでファン付き推奨", priceGuide: "2,000円前後が目安", keyword: "ケース", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fzekei%2Fe01_raspi_case_argonv3%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fzekei%2Fi%2F10000868%2F" }
         ],
         steps: ["microSDにBatoceraやRetroPieといったレトロゲーム用OSを書き込む", "Piをテレビにつないで起動し、コントローラーのボタン配置を設定", "自分が所有するゲームのROMデータをコピーする。権利には注意", "画面フィルタやセーブステートなど快適設定を調整", "アーケードスティックや2つ目のコントローラーを足して対戦仕様に"],
         tips: "ROMは自分が持っているソフトから吸い出したものを使うのがルール。特価の中古コントローラーをアキバで買うと、一気にアーケード感が出る。"
@@ -899,10 +905,10 @@
         difficultyLabel: "★★☆ 中級。配線とプログラム少し",
         time: "半日",
         buy: [
-          { name: "Raspberry Pi Pico W または Pi Zero 2 W", note: "センサー専用ならPico Wが安くて省電力", priceGuide: "Pico Wで1,500円前後が目安", keyword: "Raspberry Pi" },
-          { name: "温湿度センサー BME280かSHT31", note: "精度重視ならSHT31。モジュール基板型が配線楽", priceGuide: "800〜1,500円が目安", keyword: "温湿度センサー" },
-          { name: "ジャンパーワイヤー＋ブレッドボード", note: "はんだ付けなしで試せるセット", priceGuide: "1,000円前後が目安", keyword: "ブレッドボード" },
-          { name: "microSDカード 32GB。Pi Zeroの場合", note: "ログ保存用", priceGuide: "1,000円前後が目安", keyword: "microSD" }
+          { name: "Raspberry Pi Pico W または Pi Zero 2 W", note: "センサー専用ならPico Wが安くて省電力", priceGuide: "Pico Wで1,500円前後が目安", keyword: "Raspberry Pi", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftanoshiss%2Ftns-1a7eonvmrto3lk2r%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftanoshiss%2Fi%2F10119284%2F" },
+          { name: "温湿度センサー BME280かSHT31", note: "精度重視ならSHT31。モジュール基板型が配線楽", priceGuide: "800〜1,500円が目安", keyword: "温湿度センサー", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fshopdeclinic%2F63-3117-54%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fshopdeclinic%2Fi%2F10977556%2F" },
+          { name: "ジャンパーワイヤー＋ブレッドボード", note: "はんだ付けなしで試せるセット", priceGuide: "1,000円前後が目安", keyword: "ブレッドボード", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Ftsjahop%2F10010025%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ftsjahop%2Fi%2F10010025%2F" },
+          { name: "microSDカード 32GB。Pi Zeroの場合", note: "ログ保存用", priceGuide: "1,000円前後が目安", keyword: "microSD", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fkazamidori%2F0619659184162%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fkazamidori%2Fi%2F10014970%2F" }
         ],
         steps: ["電源・GND・SDA・SCLの4本をI2C配線でセンサーにつなぐ", "サンプルプログラムで温度・湿度が読めるか確認", "10分おきに記録するプログラムにして、グラフ表示を用意", "室温28℃超や湿度40%未満といったしきい値で通知を飛ばす設定を追加", "ケースに入れて、エアコンの風が直接当たらない場所に設置"],
         tips: "センサーはPi本体の熱源から離して置かないと、温度が高く出る。通知まで作ると、ただの計測器が家の見守りに化ける。"
@@ -916,9 +922,9 @@
         time: "1日〜週末プロジェクト",
         buy: [
           { name: "中古ミニPC。第8世代Core以降が目安", note: "アキバの中古が狙い目。省電力・静音モデルを選ぶ", priceGuide: "中古で15,000〜30,000円が目安", keyword: "ミニPC" },
-          { name: "内蔵SSD 512GB〜1TB 換装用", note: "中古PCはSSD換装で寿命と速度が伸びる。特価SSDと相性◎", priceGuide: "特価で8,000円前後が目安", keyword: "SSD" },
-          { name: "メモリ 16GB 増設用", note: "DDR4かDDR5か、型番と規格を買う前に必ず確認", priceGuide: "特価で6,000円前後が目安", keyword: "メモリ" },
-          { name: "UPS 無停電電源の小型", note: "常時稼働の保険。停電時の安全停止用", priceGuide: "10,000円前後が目安", keyword: "UPS" }
+          { name: "内蔵SSD 512GB〜1TB 換装用", note: "中古PCはSSD換装で寿命と速度が伸びる。特価SSDと相性◎", priceGuide: "特価で8,000円前後が目安", keyword: "SSD", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwin10%2F5590%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwin10%2Fi%2F10009668%2F" },
+          { name: "メモリ 16GB 増設用", note: "DDR4かDDR5か、型番と規格を買う前に必ず確認", priceGuide: "特価で6,000円前後が目安", keyword: "メモリ", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fwin10%2F5607%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fwin10%2Fi%2F10009848%2F" },
+          { name: "UPS 無停電電源の小型", note: "常時稼働の保険。停電時の安全停止用", priceGuide: "10,000円前後が目安", keyword: "UPS", rakuten: "https://af.moshimo.com/af/c/click?a_id=5930711&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fmitenekakakubamboo%2Fbe550m1-jp%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fmitenekakakubamboo%2Fi%2F10010928%2F" }
         ],
         steps: ["中古ミニPCを初期化し、SSD換装とメモリ増設で土台を整える", "常時稼働用にOSの自動更新・自動再起動と省電力設定を調整", "Tailscale等で自宅LANへ安全に接続できる状態にする。ポート開放はしない", "起動確認・容量チェック・温度ログといった状態確認の仕組みを定期実行に設定", "AIアシスタントのClaudeと連携し、まとめ通知や異常通知を受け取る導線を作る"],
         tips: "このプロジェクトは特価パーツとの相性が一番いい。SSDとメモリをセールで買ってから中古ミニPCに合わせると、総額が下がる。連携は読み取りと通知から始めること。いきなり自動操作まで広げない方が安全。パーツを全部特価で買っても、UPSまで入れるとそこそこの金額になる。財布が死ぬやつです。"
@@ -1170,6 +1176,12 @@
       }
 
       /* ---------- プロジェクト ---------- */
+      function affRakutenLink(b) {
+        if (b.rakuten) {
+          return '<a class="aff-link aff-rakuten" href="' + b.rakuten + '" data-aff-slot="rakuten" data-aff-status="live" data-aff-product="' + esc(b.name) + '" data-aff-keyword="' + esc(b.keyword) + '" rel="sponsored noopener" target="_blank" aria-label="' + esc(b.name) + 'を楽天で見る">楽天で見る</a>';
+        }
+        return '<a class="aff-link aff-rakuten" href="#" data-aff-slot="rakuten" data-aff-status="placeholder" data-aff-product="' + esc(b.name) + '" data-aff-keyword="' + esc(b.keyword) + '" rel="sponsored nofollow noopener" target="_blank" aria-label="' + esc(b.name) + 'を楽天で見る">楽天で見る</a>';
+      }
       function renderProjects() {
         document.getElementById("project-links").innerHTML = PROJECTS.map(function (p) {
           return '<button type="button" data-proj="' + p.id + '" class="' + (openProject === p.id ? "on" : "") + '" aria-label="記事 ' + esc(p.title) + '">' + esc(p.title) + "</button>";
@@ -1184,10 +1196,10 @@
         h += '<ul class="plain">' + p.canDo.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>";
         h += "<h4>買うもの</h4>";
         h += '<ul class="buylist">' + p.buy.map(function (b) {
-          return '<li><p class="bn">' + esc(b.name) + '</p><p class="bnote">' + esc(b.note) + '</p><p class="bprice tnum">価格目安：' + esc(b.priceGuide) + '</p><button type="button" class="find" data-find="' + esc(b.keyword) + '" aria-label="' + esc(b.name) + 'を特価一覧で探す">特価で探す</button></li>';
+          return '<li><p class="bn">' + esc(b.name) + '</p><p class="bnote">' + esc(b.note) + '</p><p class="bprice tnum">価格目安：' + esc(b.priceGuide) + '</p><div class="buy-actions"><button type="button" class="find" data-find="' + esc(b.keyword) + '" aria-label="' + esc(b.name) + 'を特価一覧で探す">特価で探す</button>' + affRakutenLink(b) + '</div></li>';
         }).join("") + "</ul>";
-        h += '<div class="buywrap"><table class="buy"><thead><tr><th>パーツ</th><th>価格目安</th><th>探す</th></tr></thead><tbody>' + p.buy.map(function (b) {
-          return '<tr><td><span style="font-weight:700">' + esc(b.name) + '</span><br><span style="color:var(--dim)">' + esc(b.note) + '</span></td><td class="tnum">' + esc(b.priceGuide) + '</td><td><button type="button" class="find" data-find="' + esc(b.keyword) + '" aria-label="' + esc(b.name) + 'を特価一覧で探す">特価で探す</button></td></tr>';
+        h += '<div class="buywrap"><table class="buy"><thead><tr><th>パーツ</th><th>価格目安</th><th>探す／買う</th></tr></thead><tbody>' + p.buy.map(function (b) {
+          return '<tr><td><span style="font-weight:700">' + esc(b.name) + '</span><br><span style="color:var(--dim)">' + esc(b.note) + '</span></td><td class="tnum">' + esc(b.priceGuide) + '</td><td><div class="buy-actions"><button type="button" class="find" data-find="' + esc(b.keyword) + '" aria-label="' + esc(b.name) + 'を特価一覧で探す">特価で探す</button>' + affRakutenLink(b) + '</div></td></tr>';
         }).join("") + "</tbody></table></div>";
         h += "<h4>作り方の概要</h4>";
         h += '<ol class="steps">' + p.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>";
@@ -1275,6 +1287,14 @@
         openProject = openProject === id ? null : id; renderProjects();
       });
       document.getElementById("project-body").addEventListener("click", function (e) {
+        var aff = e.target.closest("[data-aff-slot]");
+        if (aff) {
+          if (aff.getAttribute("data-aff-status") === "placeholder" || aff.getAttribute("href") === "#") {
+            e.preventDefault();
+            try { trackEvent("click_aff_placeholder", { network: aff.getAttribute("data-aff-slot"), item_name: (aff.getAttribute("data-aff-product") || "").slice(0, 100) }); } catch (err) {}
+          }
+          return;
+        }
         var b = e.target.closest("[data-find]"); if (!b) return;
         jumpToDeals(b.getAttribute("data-find"));
       });
