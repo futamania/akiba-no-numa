@@ -8,12 +8,30 @@
     <dc:creator>ネフダスキー</dc:creator>
     <managingEditor>ネフダスキー</managingEditor>
     <language>ja</language>
-    <lastBuildDate>Sat, 28 Nov 2026 08:29:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
     <image>
       <url>https://futamania.github.io/akiba-no-numa/assets/ogp.jpg</url>
       <title>アキバの沼</title>
       <link>https://futamania.github.io/akiba-no-numa/</link>
     </image>
+
+    <item>
+      <title>31gのiPod nanoにiOS 10まで載せちまったやつがいる</title>
+      <link>https://futamania.github.io/akiba-no-numa/#articles</link>
+      <guid isPermaLink="false">akiba-no-numa-ipod-nano-ios</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
+      <description>第7世代iPod nanoにiPhone OS 1〜iOS 10をブートさせるプロジェクト。止まっていたダウンロードは再開したし、文鎮化への復旧手順も出た。</description>
+    </item>
+
+    <item>
+      <title>壁に貼るスマートホームパネルをラズパイで自作する話</title>
+      <link>https://futamania.github.io/akiba-no-numa/#articles</link>
+      <guid isPermaLink="false">akiba-no-numa-fuse-wall-panel</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <dc:creator>ネフダスキー</dc:creator>
+      <description>Raspberry Pi Compute Moduleと正方形タッチスクリーンで壁掛けパネルを自作した投稿が海外で回っていた。うちの家に持ち込むなら、つなぎ先の作り替えが要る。</description>
+    </item>
 
     <item>
       <title>特価・中古入荷の一覧を更新（191件）</title>
